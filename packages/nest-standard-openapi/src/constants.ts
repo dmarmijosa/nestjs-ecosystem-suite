@@ -1,0 +1,9 @@
+export const STANDARD_API_TAGS = 'standard_openapi:tags';
+export const STANDARD_API_OPERATION = 'standard_openapi:operation';
+export const STANDARD_API_BODY = 'standard_openapi:body';
+export const STANDARD_API_QUERY = 'standard_openapi:query';
+export const STANDARD_API_PARAMS = 'standard_openapi:params';
+export const STANDARD_API_HEADERS = 'standard_openapi:headers';
+export const STANDARD_API_RESPONSES = 'standard_openapi:responses';
+export const STANDARD_API_EXCLUDE = 'standard_openapi:exclude';
+export const STANDARD_OPENAPI_OPTIONS = 'STANDARD_OPENAPI_OPTIONS';

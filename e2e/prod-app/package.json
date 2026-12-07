@@ -1,0 +1,25 @@
+{
+  "name": "nestjs-ecosystem-prod-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "verify": "node verify-live.mjs"
+  },
+  "dependencies": {
+    "@dmarmijosa/nest-ai-guardrails": "^1.0.0",
+    "@dmarmijosa/nest-rpc": "^1.0.0",
+    "@dmarmijosa/nest-standard-openapi": "^1.0.0",
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/platform-express": "^12.6.3",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.2"
+  }
+}

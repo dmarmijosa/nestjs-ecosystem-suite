@@ -1,0 +1,71 @@
+{
+  "name": "@dmarmijosa/nest-ai-guardrails",
+  "version": "1.0.0",
+  "description": "Production-ready AI Guardrails (PII Redaction, Prompt Injection Defense, Per-Tenant Token/Cost Budgets, and Semantic Caching) for NestJS v11/v12, @nestjs/ai, and @nestjs/mcp",
+  "keywords": [
+    "nestjs",
+    "ai",
+    "guardrails",
+    "llm",
+    "pii",
+    "redaction",
+    "prompt-injection",
+    "semantic-cache",
+    "token-budget",
+    "mcp",
+    "nestjs-ai",
+    "nestjs-mcp",
+    "security",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "dmarmijosa",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmarmijosa/nestjs-ecosystem-suite.git",
+    "directory": "packages/nest-ai-guardrails"
+  },
+  "homepage": "https://github.com/dmarmijosa/nestjs-ecosystem-suite/tree/main/packages/nest-ai-guardrails#readme",
+  "bugs": {
+    "url": "https://github.com/dmarmijosa/nestjs-ecosystem-suite/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^11.0.0 || ^12.0.0",
+    "@nestjs/core": "^11.0.0 || ^12.0.0",
+    "rxjs": "^7.8.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "clean": "rm -rf dist"
+  }
+}

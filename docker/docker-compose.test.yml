@@ -1,0 +1,36 @@
+services:
+  prod-app-node22:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.prod
+      args:
+        NODE_VERSION: 22-alpine
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+    ports:
+      - "3022:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 6
+      start_period: 5s
+
+  prod-app-node24:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.prod
+      args:
+        NODE_VERSION: 24-alpine
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+    ports:
+      - "3024:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 6
+      start_period: 5s
