@@ -1,6 +1,6 @@
 {
   "name": "@dmarmijosa/nest-ai-guardrails",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Production-ready AI Guardrails (PII Redaction, Prompt Injection Defense, Per-Tenant Token/Cost Budgets, and Semantic Caching) for NestJS v11/v12, @nestjs/ai, and @nestjs/mcp",
   "keywords": [
     "nestjs",
@@ -16,10 +16,17 @@
     "nestjs-ai",
     "nestjs-mcp",
     "security",
-    "typescript"
+    "typescript",
+    "nest",
+    "nestjs-module",
+    "nestjs-library",
+    "nodejs"
   ],
   "license": "MIT",
-  "author": "dmarmijosa",
+  "author": {
+    "name": "Danny Armijos",
+    "url": "https://danny-armijos.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dmarmijosa/nestjs-ecosystem-suite.git",

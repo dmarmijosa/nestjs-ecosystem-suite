@@ -1,9 +1,26 @@
-# @dmarmijosa/nest-ai-guardrails
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dmarmijosa/nestjs-ecosystem-suite/main/.github/assets/nest-ai-guardrails-banner.png" alt="@dmarmijosa/nest-ai-guardrails — PII redaction, prompt-injection defense, budgets & semantic cache" width="100%" />
+</p>
 
-[![npm version](https://img.shields.io/npm/v/@dmarmijosa/nest-ai-guardrails.svg)](https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails)
-[![license](https://img.shields.io/npm/l/@dmarmijosa/nest-ai-guardrails.svg)](./LICENSE)
-[![NestJS](https://img.shields.io/badge/NestJS-v11%20%7C%20v12-E0234E?logo=nestjs)](https://nestjs.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript)](https://www.typescriptlang.org/)
+<h1 align="center">@dmarmijosa/nest-ai-guardrails</h1>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails"><img src="https://img.shields.io/npm/v/@dmarmijosa/nest-ai-guardrails?style=flat-square&color=cb3837&logo=npm" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails"><img src="https://img.shields.io/npm/dm/@dmarmijosa/nest-ai-guardrails?style=flat-square" alt="npm downloads" /></a>
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails"><img src="https://img.shields.io/npm/types/@dmarmijosa/nest-ai-guardrails?style=flat-square" alt="types" /></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/node/v/@dmarmijosa/nest-ai-guardrails?style=flat-square&logo=node.js&logoColor=white" alt="node" /></a>
+  <a href="https://nestjs.com"><img src="https://img.shields.io/badge/NestJS-v11%20%7C%20v12-E0234E?style=flat-square&logo=nestjs" alt="NestJS v11 | v12" /></a>
+  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-ready-F59E0B?style=flat-square" alt="MCP ready" /></a>
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-ai-guardrails/LICENSE"><img src="https://img.shields.io/npm/l/@dmarmijosa/nest-ai-guardrails?style=flat-square" alt="license" /></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/tree/main/packages/nest-ai-guardrails">Source</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-ai-guardrails/CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/issues">Report a bug</a>
+</p>
 
 Production-ready **AI Guardrails** for **NestJS v11/v12**, `@nestjs/ai`, `@nestjs/mcp`, and any LLM-powered controller or service:
 
@@ -12,6 +29,18 @@ Production-ready **AI Guardrails** for **NestJS v11/v12**, `@nestjs/ai`, `@nestj
 - **Per-Tenant Token & Cost Budgets (`@AiBudget` / `AiBudgetService`)** — Fixed hourly/daily/monthly windows backed by a pluggable `GuardrailsStore`, built-in pricing table for OpenAI, Anthropic, and Google Gemini models, soft-limit callbacks, and hard-limit enforcement (HTTP 429).
 - **Semantic & Normalized Response Caching (`@AiSemanticCache` / `SemanticCacheService`)** — Exact-match fast path + cosine similarity search with tenant/namespace isolation, TTL expiration, hit/miss metrics, and a zero-dependency `LocalNgramEmbedder` (or plug in OpenAI/Bedrock/Gemini embeddings).
 - **Zero runtime dependencies** — Dual ESM + CJS build, full TypeScript strict types, works out of the box with `InMemoryGuardrailsStore` or any custom Redis/Postgres `GuardrailsStore`.
+
+---
+
+## Table of contents
+
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Feature Guides](#feature-guides)
+- [API Reference](#api-reference)
+- [Related packages](#related-packages)
+- [Author & support](#author--support)
+- [License](#license)
 
 ---
 
@@ -265,6 +294,25 @@ AiGuardrailsModule.forRootAsync({
 
 ---
 
+## Related packages
+
+`@dmarmijosa/nest-ai-guardrails` is part of the **[NestJS Ecosystem Suite](https://github.com/dmarmijosa/nestjs-ecosystem-suite)**, a set of small, focused libraries for modern NestJS that work well together:
+
+| Package | What it does |
+| --- | --- |
+| [`@dmarmijosa/nest-rpc`](https://www.npmjs.com/package/@dmarmijosa/nest-rpc) | End-to-end type-safe RPC contracts & fetch client |
+| [`@dmarmijosa/nest-standard-openapi`](https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi) | OpenAPI 3.1 + Scalar docs from Standard Schema |
+
+## Author & support
+
+Built and maintained by **Danny Armijos** — Senior Full Stack Developer (Angular · NestJS).
+
+- Website: [danny-armijos.com](https://danny-armijos.com)
+- LinkedIn: [linkedin.com/in/dmarmijosa](https://www.linkedin.com/in/dmarmijosa)
+- GitHub: [@dmarmijosa](https://github.com/dmarmijosa)
+
+Found a bug or have an idea? [Open an issue](https://github.com/dmarmijosa/nestjs-ecosystem-suite/issues). If this package saves you time, a ⭐ on [GitHub](https://github.com/dmarmijosa/nestjs-ecosystem-suite) helps others find it.
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-ai-guardrails/LICENSE) © [Danny Armijos](https://danny-armijos.com)

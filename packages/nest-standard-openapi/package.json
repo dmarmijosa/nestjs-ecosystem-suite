@@ -1,6 +1,6 @@
 {
   "name": "@dmarmijosa/nest-standard-openapi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Universal Standard Schema to OpenAPI 3.1 + Scalar UI bridge for NestJS v11/v12 with zero DTO classes",
   "keywords": [
     "nestjs",
@@ -13,10 +13,17 @@
     "valibot",
     "arktype",
     "json-schema",
-    "typescript"
+    "typescript",
+    "nest",
+    "nestjs-module",
+    "nestjs-library",
+    "nodejs"
   ],
   "license": "MIT",
-  "author": "dmarmijosa",
+  "author": {
+    "name": "Danny Armijos",
+    "url": "https://danny-armijos.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dmarmijosa/nestjs-ecosystem-suite.git",

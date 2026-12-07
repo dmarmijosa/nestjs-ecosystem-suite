@@ -1,6 +1,6 @@
 {
   "name": "@dmarmijosa/nest-rpc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-codegen, end-to-end type-safe RPC contract and client library for NestJS v11/v12 with Standard Schema (Zod, Valibot, ArkType)",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -51,9 +51,16 @@
     "contract",
     "fetch-client",
     "typescript",
-    "zero-codegen"
+    "zero-codegen",
+    "nest",
+    "nestjs-module",
+    "nestjs-library",
+    "nodejs"
   ],
-  "author": "dmarmijosa",
+  "author": {
+    "name": "Danny Armijos",
+    "url": "https://danny-armijos.com"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",

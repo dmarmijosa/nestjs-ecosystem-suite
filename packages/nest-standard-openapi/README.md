@@ -1,13 +1,46 @@
-# @dmarmijosa/nest-standard-openapi
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dmarmijosa/nestjs-ecosystem-suite/main/.github/assets/nest-standard-openapi-banner.png" alt="@dmarmijosa/nest-standard-openapi — OpenAPI 3.1 + Scalar docs from Standard Schema" width="100%" />
+</p>
 
-[![npm version](https://img.shields.io/npm/v/@dmarmijosa/nest-standard-openapi.svg)](https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi)
-[![license](https://img.shields.io/npm/l/@dmarmijosa/nest-standard-openapi.svg)](./LICENSE)
-[![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1.0-6BA539.svg)](https://spec.openapis.org/oas/v3.1.0)
-[![Standard Schema](https://img.shields.io/badge/Standard%20Schema-v1-blue.svg)](https://standardschema.dev)
+<h1 align="center">@dmarmijosa/nest-standard-openapi</h1>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi"><img src="https://img.shields.io/npm/v/@dmarmijosa/nest-standard-openapi?style=flat-square&color=cb3837&logo=npm" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi"><img src="https://img.shields.io/npm/dm/@dmarmijosa/nest-standard-openapi?style=flat-square" alt="npm downloads" /></a>
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi"><img src="https://img.shields.io/npm/types/@dmarmijosa/nest-standard-openapi?style=flat-square" alt="types" /></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/node/v/@dmarmijosa/nest-standard-openapi?style=flat-square&logo=node.js&logoColor=white" alt="node" /></a>
+  <a href="https://nestjs.com"><img src="https://img.shields.io/badge/NestJS-v11%20%7C%20v12-E0234E?style=flat-square&logo=nestjs" alt="NestJS v11 | v12" /></a>
+  <a href="https://spec.openapis.org/oas/v3.1.0"><img src="https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI 3.1" /></a>
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-standard-openapi/LICENSE"><img src="https://img.shields.io/npm/l/@dmarmijosa/nest-standard-openapi?style=flat-square" alt="license" /></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#quick-start-zod-v4">Quick start</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/tree/main/packages/nest-standard-openapi">Source</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-standard-openapi/CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/issues">Report a bug</a>
+</p>
 
 Universal **Standard Schema ↔ OpenAPI 3.1 + Scalar API Reference UI** bridge for **NestJS v11 / v12** — with **zero DTO classes**, zero `class-validator`, and zero `class-transformer` boilerplate.
 
 Works out of the box with **Zod v4+**, **ArkType**, or any library implementing [`StandardJSONSchemaV1`](https://standardschema.dev/json-schema) — plus graceful fallback and pluggable converters for **Valibot** and plain **JSON Schema**.
+
+---
+
+## Table of contents
+
+- [Why @dmarmijosa/nest-standard-openapi?](#why-dmarmijosanest-standard-openapi)
+- [Installation](#installation)
+- [Quick Start (Zod v4)](#quick-start-zod-v4)
+- [Using with Valibot (or custom Standard Schema libraries)](#using-with-valibot-or-custom-standard-schema-libraries)
+- [Decorators Reference](#decorators-reference)
+- [Schema Helpers & Programmatic API](#schema-helpers--programmatic-api)
+- [Scalar UI Options](#scalar-ui-options)
+- [Compatibility](#compatibility)
+- [Related packages](#related-packages)
+- [Author & support](#author--support)
+- [License](#license)
 
 ---
 
@@ -217,6 +250,25 @@ StandardOpenApiModule.forRoot({
 
 ---
 
+## Related packages
+
+`@dmarmijosa/nest-standard-openapi` is part of the **[NestJS Ecosystem Suite](https://github.com/dmarmijosa/nestjs-ecosystem-suite)**, a set of small, focused libraries for modern NestJS that work well together:
+
+| Package | What it does |
+| --- | --- |
+| [`@dmarmijosa/nest-rpc`](https://www.npmjs.com/package/@dmarmijosa/nest-rpc) | End-to-end type-safe RPC contracts & fetch client |
+| [`@dmarmijosa/nest-ai-guardrails`](https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails) | PII redaction, prompt-injection defense, budgets & semantic cache |
+
+## Author & support
+
+Built and maintained by **Danny Armijos** — Senior Full Stack Developer (Angular · NestJS).
+
+- Website: [danny-armijos.com](https://danny-armijos.com)
+- LinkedIn: [linkedin.com/in/dmarmijosa](https://www.linkedin.com/in/dmarmijosa)
+- GitHub: [@dmarmijosa](https://github.com/dmarmijosa)
+
+Found a bug or have an idea? [Open an issue](https://github.com/dmarmijosa/nestjs-ecosystem-suite/issues). If this package saves you time, a ⭐ on [GitHub](https://github.com/dmarmijosa/nestjs-ecosystem-suite) helps others find it.
+
 ## License
 
-[MIT](./LICENSE) © dmarmijosa
+[MIT](https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-standard-openapi/LICENSE) © [Danny Armijos](https://danny-armijos.com)

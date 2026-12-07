@@ -1,14 +1,44 @@
-# @dmarmijosa/nest-rpc
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dmarmijosa/nestjs-ecosystem-suite/main/.github/assets/nest-rpc-banner.png" alt="@dmarmijosa/nest-rpc — End-to-end type-safe RPC contracts & fetch client" width="100%" />
+</p>
 
-[![npm version](https://img.shields.io/npm/v/@dmarmijosa/nest-rpc.svg)](https://www.npmjs.com/package/@dmarmijosa/nest-rpc)
-[![license](https://img.shields.io/npm/l/@dmarmijosa/nest-rpc.svg)](./LICENSE)
-[![NestJS](https://img.shields.io/badge/NestJS-v11%20%7C%20v12-E0234E.svg)](https://nestjs.com)
-[![Standard Schema](https://img.shields.io/badge/Standard%20Schema-v1-4B32C3.svg)](https://standardschema.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg)](https://www.typescriptlang.org)
+<h1 align="center">@dmarmijosa/nest-rpc</h1>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-rpc"><img src="https://img.shields.io/npm/v/@dmarmijosa/nest-rpc?style=flat-square&color=cb3837&logo=npm" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-rpc"><img src="https://img.shields.io/npm/dm/@dmarmijosa/nest-rpc?style=flat-square" alt="npm downloads" /></a>
+  <a href="https://www.npmjs.com/package/@dmarmijosa/nest-rpc"><img src="https://img.shields.io/npm/types/@dmarmijosa/nest-rpc?style=flat-square" alt="types" /></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/node/v/@dmarmijosa/nest-rpc?style=flat-square&logo=node.js&logoColor=white" alt="node" /></a>
+  <a href="https://nestjs.com"><img src="https://img.shields.io/badge/NestJS-v11%20%7C%20v12-E0234E?style=flat-square&logo=nestjs" alt="NestJS v11 | v12" /></a>
+  <a href="https://standardschema.dev"><img src="https://img.shields.io/badge/Standard%20Schema-v1-4B32C3?style=flat-square" alt="Standard Schema" /></a>
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-rpc/LICENSE"><img src="https://img.shields.io/npm/l/@dmarmijosa/nest-rpc?style=flat-square" alt="license" /></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/tree/main/packages/nest-rpc">Source</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-rpc/CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/dmarmijosa/nestjs-ecosystem-suite/issues">Report a bug</a>
+</p>
 
 **Zero-codegen, end-to-end type-safe RPC contracts and fetch client for NestJS v11/v12 powered by [Standard Schema v1](https://standardschema.dev).**
 
 Define your HTTP contract once using **Zod v4**, **Valibot**, **ArkType**, or any Standard Schema v1 library. Bind it directly to NestJS controllers with automatic request/response validation, and call it from any frontend or microservice with full TypeScript autocomplete — no OpenAPI codegen, no DTO boilerplate, no `class-validator`.
+
+---
+
+## Table of contents
+
+- [Features](#features)
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Error Handling](#error-handling)
+- [API Reference](#api-reference)
+- [Compatibility](#compatibility)
+- [Related packages](#related-packages)
+- [Author & support](#author--support)
+- [License](#license)
 
 ---
 
@@ -286,6 +316,25 @@ try {
 
 ---
 
+## Related packages
+
+`@dmarmijosa/nest-rpc` is part of the **[NestJS Ecosystem Suite](https://github.com/dmarmijosa/nestjs-ecosystem-suite)**, a set of small, focused libraries for modern NestJS that work well together:
+
+| Package | What it does |
+| --- | --- |
+| [`@dmarmijosa/nest-standard-openapi`](https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi) | OpenAPI 3.1 + Scalar docs from Standard Schema |
+| [`@dmarmijosa/nest-ai-guardrails`](https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails) | PII redaction, prompt-injection defense, budgets & semantic cache |
+
+## Author & support
+
+Built and maintained by **Danny Armijos** — Senior Full Stack Developer (Angular · NestJS).
+
+- Website: [danny-armijos.com](https://danny-armijos.com)
+- LinkedIn: [linkedin.com/in/dmarmijosa](https://www.linkedin.com/in/dmarmijosa)
+- GitHub: [@dmarmijosa](https://github.com/dmarmijosa)
+
+Found a bug or have an idea? [Open an issue](https://github.com/dmarmijosa/nestjs-ecosystem-suite/issues). If this package saves you time, a ⭐ on [GitHub](https://github.com/dmarmijosa/nestjs-ecosystem-suite) helps others find it.
+
 ## License
 
-[MIT](./LICENSE) © dmarmijosa
+[MIT](https://github.com/dmarmijosa/nestjs-ecosystem-suite/blob/main/packages/nest-rpc/LICENSE) © [Danny Armijos](https://danny-armijos.com)

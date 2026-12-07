@@ -6,9 +6,9 @@ Modern, production-ready community libraries for **NestJS v11 / v12**, built wit
 
 | Package | Version | Description | Links |
 | --- | --- | --- | --- |
-| [`@dmarmijosa/nest-rpc`](./packages/nest-rpc) | `1.0.0` | Zero-codegen, end-to-end type-safe RPC contracts & `fetch` client for NestJS with Standard Schema (Zod, Valibot, ArkType). | [README](./packages/nest-rpc/README.md) · [npm](https://www.npmjs.com/package/@dmarmijosa/nest-rpc) |
-| [`@dmarmijosa/nest-standard-openapi`](./packages/nest-standard-openapi) | `1.0.0` | Universal Standard Schema to OpenAPI 3.1 + Scalar API Reference UI bridge for NestJS with zero DTO classes. | [README](./packages/nest-standard-openapi/README.md) · [npm](https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi) |
-| [`@dmarmijosa/nest-ai-guardrails`](./packages/nest-ai-guardrails) | `1.0.0` | Production AI Guardrails for NestJS, `@nestjs/ai`, and `@nestjs/mcp`: PII redaction, prompt injection defense, per-tenant token/USD budgets, and semantic caching. | [README](./packages/nest-ai-guardrails/README.md) · [npm](https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails) |
+| [`@dmarmijosa/nest-rpc`](./packages/nest-rpc) | `1.0.1` | Zero-codegen, end-to-end type-safe RPC contracts & `fetch` client for NestJS with Standard Schema (Zod, Valibot, ArkType). | [README](./packages/nest-rpc/README.md) · [npm](https://www.npmjs.com/package/@dmarmijosa/nest-rpc) |
+| [`@dmarmijosa/nest-standard-openapi`](./packages/nest-standard-openapi) | `1.0.1` | Universal Standard Schema to OpenAPI 3.1 + Scalar API Reference UI bridge for NestJS with zero DTO classes. | [README](./packages/nest-standard-openapi/README.md) · [npm](https://www.npmjs.com/package/@dmarmijosa/nest-standard-openapi) |
+| [`@dmarmijosa/nest-ai-guardrails`](./packages/nest-ai-guardrails) | `1.0.1` | Production AI Guardrails for NestJS, `@nestjs/ai`, and `@nestjs/mcp`: PII redaction, prompt injection defense, per-tenant token/USD budgets, and semantic caching. | [README](./packages/nest-ai-guardrails/README.md) · [npm](https://www.npmjs.com/package/@dmarmijosa/nest-ai-guardrails) |
 
 ## Quick Install
 
